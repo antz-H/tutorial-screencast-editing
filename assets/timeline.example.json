@@ -1,0 +1,134 @@
+{
+  "title": "A2UI / 从协议到交互界面",
+  "source": "recording.mp4",
+  "fps": 15,
+  "font": "Microsoft YaHei",
+  "shots": [
+    {
+      "layout": "sidebar",
+      "chapter": "协议概览",
+      "start": 0,
+      "end": 7.5,
+      "label": "开源协议",
+      "heading": [
+        "让 Agent 生成",
+        "可交互的界面"
+      ],
+      "detail": "用 JSON 描述界面，由客户端渲染。",
+      "crop": [
+        292,
+        62,
+        1340,
+        964
+      ],
+      "captions": [
+        {
+          "start": 0,
+          "end": 2.9,
+          "text": "分享一下我最近发现的一个工具"
+        },
+        {
+          "start": 3.5,
+          "end": 7.3,
+          "text": "它叫 A2UI，可以让 Agent 生成界面"
+        }
+      ]
+    },
+    {
+      "layout": "focus",
+      "chapter": "天气示例 · 交互流程",
+      "start": 89.2,
+      "end": 94.2,
+      "crop": [
+        498,
+        136,
+        1350,
+        820
+      ],
+      "highlights": [
+        {
+          "start": 0.6,
+          "end": 5,
+          "box": [
+            0.03,
+            0.2,
+            0.27,
+            0.7
+          ]
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 2.3,
+          "text": "先看一个场景"
+        },
+        {
+          "start": 2.9,
+          "end": 4.9,
+          "text": "「今天北京天气怎么样？」"
+        }
+      ]
+    },
+    {
+      "layout": "compare",
+      "chapter": "拆解 · WebSocket 消息",
+      "start": 210.7,
+      "end": 219.5,
+      "left": {
+        "crop": [
+          768,
+          0,
+          1020,
+          552
+        ],
+        "label": "演示界面",
+        "note": "这一轮生成的酒店卡片"
+      },
+      "right": {
+        "crop": [
+          194,
+          720,
+          1056,
+          438
+        ],
+        "label": "请求与返回",
+        "note": "chat → createSurface"
+      },
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 4.9,
+          "text": "服务端返回了 createSurface 消息"
+        },
+        {
+          "start": 5.1,
+          "end": 8.6,
+          "text": "客户端用它创建这一轮的界面"
+        }
+      ]
+    },
+    {
+      "layout": "end",
+      "chapter": "总结",
+      "duration": 4.8,
+      "heading": "从一句需求，到一轮界面交互",
+      "steps": [
+        {
+          "heading": "用户提出需求",
+          "detail": "提问，或点击界面组件"
+        },
+        {
+          "heading": "Agent 描述界面",
+          "detail": "组织组件和数据，返回 JSON"
+        },
+        {
+          "heading": "客户端渲染",
+          "detail": "显示界面，并回传下一次操作"
+        }
+      ],
+      "invitation": "有兴趣可以试试，欢迎私信交流",
+      "invitation_start": 1.8
+    }
+  ]
+}

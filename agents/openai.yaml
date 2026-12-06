@@ -1,0 +1,4 @@
+interface:
+  display_name: "教程式录屏剪辑"
+  short_description: "把技术演示剪成左侧要点、右侧画面、底部字幕的教程视频"
+  default_prompt: "用 $tutorial-screencast-editing 把这段录屏剪成有要点、演示画面、字幕和总结卡的技术教程。"
